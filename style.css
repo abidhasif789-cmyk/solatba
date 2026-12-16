@@ -1,0 +1,31 @@
+:root{--ink:#173b57;--teal:#0f766e;--sun:#ffcf3f;--coral:#ff7a59;--sky:#e6f7fb}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--sky);color:var(--ink);font:500 18px/1.6 Nunito,ui-rounded,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,.brand{font-family:Fredoka,ui-rounded,sans-serif;line-height:1.2}
+h1{font-size:clamp(2.2rem,8vw,4rem);color:var(--teal);margin:.2em 0}h2{font-size:clamp(1.6rem,6vw,2.4rem)}h3{margin:.4em 0}
+header{background:#fff;padding:10px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;border-bottom:5px solid var(--sun)}
+.brand{font-weight:700;font-size:1.3rem;color:var(--teal);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px}nav a{padding:8px 12px;border-radius:99px;color:var(--ink);text-decoration:none;font-weight:800;font-size:.95rem}nav a.on{background:var(--teal);color:#fff}
+main{max-width:1000px;margin:auto;padding:16px}section{display:none}section.on{display:block}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;align-items:center}img{max-width:100%}
+.btn,#mBtns button,.opt,.pad button{font:800 1rem Nunito,sans-serif;border:0;border-radius:18px;padding:12px 22px;min-height:48px;cursor:pointer;background:var(--coral);color:var(--ink);text-decoration:none;display:inline-block;margin:5px}
+.alt{background:var(--sun)}.opt{background:#fff;border:3px solid #9bd5d0}.opt.ok{background:#b9f0a8;border-color:#2e8b2e}.opt.no{background:#ffd0c7;border-color:#c0392b}
+:focus-visible{outline:4px solid #5b3fd1;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:12px 0}
+.card{background:var(--c,#fff);border-radius:24px;padding:18px;border:3px solid #fff;margin:10px 0}.grid .card{margin:0}
+a.card{color:inherit;text-decoration:none;transition:transform .2s}a.card:hover{transform:translateY(-4px)}
+.big{font-size:3.2rem;display:block;line-height:1.2}.wide{display:flex;flex-wrap:wrap;gap:16px}.wide div{flex:1 1 220px}
+#timeline{display:flex;flex-wrap:wrap;background:linear-gradient(90deg,#f7c6e0,#ffe680,#ffb65c,#f4846a,#6b6fc4);border-radius:24px;padding:8px}
+#timeline button{flex:1 1 90px;font:600 1rem Fredoka,sans-serif;background:#fffc;color:var(--ink);border:3px solid transparent;border-radius:18px;margin:4px;padding:8px;cursor:pointer}#timeline button.on{border-color:var(--ink);background:#fff}
+.game{position:relative;height:min(62vh,480px);min-height:300px;border-radius:24px;overflow:hidden;background:#aee3f5}
+canvas{width:100%;height:100%;display:block}.hud{position:absolute;top:8px;left:8px;right:8px;background:#fffd;border-radius:16px;padding:4px 12px;font-weight:800;font-size:.95rem}.bar{position:static;margin-bottom:8px}
+progress{width:100%;height:10px;accent-color:var(--teal)}
+.msg{position:absolute;bottom:8px;left:8px;right:8px;text-align:center;font-weight:800;pointer-events:none}.msg span{background:#fff;border-radius:16px;padding:6px 14px;display:inline-block}
+.ask{background:#fff;border-radius:18px;padding:8px 14px;margin-bottom:8px}.ask:empty{display:none}
+.lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-size:.95rem}.lanes span{border:3px solid #9bd5d0;border-radius:14px;padding:4px}.lanes span.on{background:var(--sun);border-color:var(--ink)}
+.pad{display:flex;justify-content:center;flex-wrap:wrap;touch-action:none;user-select:none}.pad button{background:var(--teal);color:#fff;min-width:56px;padding:12px 16px;-webkit-touch-callout:none}
+textarea{width:100%;min-height:120px;font:500 1rem Nunito,sans-serif;border:3px solid #9bd5d0;border-radius:18px;padding:12px;resize:vertical}textarea:disabled{background:#eef2f3}
+#modal{position:fixed;inset:0;background:#173b57aa;display:grid;place-items:center;padding:14px;z-index:9}#modal .card{width:min(100%,520px);max-height:90vh;overflow:auto;text-align:center}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:4px}.match .sel{background:var(--sun)}
+footer{text-align:center;padding:24px 12px;background:var(--ink);color:#fff}footer a{color:var(--sun)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

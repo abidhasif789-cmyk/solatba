@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solat Tiang Agama</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#utama">🕌 Solat Tiang Agama</a><nav id="nav"></nav></header>
+<main>
+<section id="utama">
+ <div class="hero"><div><h1>SOLAT TIANG AGAMA</h1><p>Jom kenali lima waktu solat fardu dan pelajari kepentingan menunaikan solat pada awal waktu!</p><a class="btn" href="#menu">MULA BELAJAR</a></div><img src="assets/images/masjid.svg" alt="Gambar masjid pada waktu pagi"></div>
+ <h2>MAKLUMAT PEMBELAJARAN</h2>
+ <div class="grid">
+  <article class="card"><h3>STANDARD KANDUNGAN</h3><p>4.4 Memahami dan mengamalkan solat fardu.</p></article>
+  <article class="card"><h3>STANDARD PEMBELAJARAN</h3><ul><li>4.4.3 Menyatakan lima waktu solat fardu.</li><li>4.4.4 Menjelaskan waktu bagi setiap solat fardu.</li><li>4.4.5 Menghuraikan kepentingan solat fardu pada awal waktu.</li></ul></article>
+  <article class="card"><h3>OBJEKTIF PEMBELAJARAN</h3><p>Pada akhir pembelajaran, murid dapat:</p><ol><li>Menyatakan lima waktu solat fardu dengan betul.</li><li>Menjelaskan waktu bermula dan berakhir bagi setiap solat fardu.</li><li>Menghuraikan kepentingan menunaikan solat fardu pada awal waktu.</li></ol></article>
+ </div>
+</section>
+<section id="menu"><h2>Menu Pembelajaran</h2><p>Hai, murid-murid! Pilih satu kad untuk meneruskan pengembaraan.</p><div class="grid" id="menuGrid"></div></section>
+<section id="pengenalan">
+ <h2>Pengenalan</h2>
+ <div class="card wide"><span class="big">🧎</span><div><h3>Apa Itu Solat Fardu?</h3><p>Solat ialah ibadah kepada Allah yang mempunyai bacaan dan perbuatan tertentu. Solat dimulakan dengan takbiratul ihram dan diakhiri dengan salam. <b>Solat fardu ialah solat yang wajib</b> ditunaikan oleh orang Islam yang cukup syaratnya, lima waktu setiap hari.</p></div></div>
+ <h3>Lima Waktu Solat Fardu</h3><div class="grid" id="prayers"></div>
+ <h3>Garis Masa Lima Waktu Solat</h3><p>Tekan satu waktu untuk melihat maklumatnya.</p><div id="timeline"></div><p id="tlInfo" class="card" aria-live="polite"></p>
+ <h3>Kepentingan Solat Fardu</h3><div class="grid" id="why"></div>
+ <h3>Kepentingan Solat pada Awal Waktu</h3><div class="grid" id="early"></div>
+ <h3>Aktiviti Mini</h3><p>Pilih satu jawapan bagi setiap soalan. Boleh cuba lagi jika tersilap.</p><div id="mini"></div>
+ <a class="btn" href="#tutorial">Teruskan ke Tutorial</a>
+</section>
+<section id="tutorial">
+ <h2>PRAYER WORLD ADVENTURE</h2>
+ <p>Kumpulkan 5 bintang ⭐, baca papan maklumat 📘, lompat melepasi sungai dan pergi ke bendera 🚩. Guna butang anak panah atau papan kekunci (anak panah / WASD). Tekan Ruang untuk melompat.</p>
+ <div class="game"><canvas id="c1"></canvas><div class="hud" id="hud1"></div><div class="msg" id="msg1"></div></div>
+ <div class="pad" data-g="1"><button data-k="left" aria-label="Kiri">⬅️</button><button data-k="up" aria-label="Depan">⬆️</button><button data-k="down" aria-label="Belakang">⬇️</button><button data-k="right" aria-label="Kanan">➡️</button><button data-k="jump">Lompat</button></div>
+ <button class="btn alt" id="reset1">Main semula</button>
+</section>
+<section id="kuiz">
+ <h2>PRAYER RUNNER CHALLENGE</h2>
+ <p>Baca soalan, kemudian lari ke lorong jawapan yang betul sebelum sampai ke pintu gerbang. Elakkan halangan dan kumpulkan bintang. Guna ⬅️ ➡️ untuk bertukar lorong dan Ruang untuk melompat.</p>
+ <div class="hud bar" id="hud2"></div><div class="ask" id="ask" aria-live="polite"></div>
+ <div class="game"><canvas id="c2"></canvas><div class="msg" id="msg2"></div></div>
+ <div class="pad" data-g="2"><button data-k="left" aria-label="Kiri">⬅️</button><button data-k="jump">Lompat</button><button data-k="right" aria-label="Kanan">➡️</button></div>
+ <button class="btn" id="start2">Mula berlari</button>
+</section>
+<section id="penutup"><h2>REFLEKSI PEMBELAJARAN</h2><p>Taip jawapan anda, kemudian tekan HANTAR.</p><div id="reflect"></div><p id="done" class="card" aria-live="polite" hidden></p><div id="summary"></div></section>
+</main>
+<footer>Solat Tiang Agama · Pendidikan Islam Tahun 1 · Sekolah Rendah Malaysia<br><a href="#menu">Kembali ke Menu</a></footer>
+<div id="modal" hidden><div class="card" role="dialog" aria-modal="true"><h3 id="mTitle"></h3><div id="mBody"></div><div id="mBtns"></div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+<script src="games/games.js"></script>
+</body></html>
